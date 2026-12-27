@@ -1,0 +1,565 @@
+{
+  "default_scenario": {
+    "chart_points": 36,
+    "empty": false,
+    "empty_reason": null,
+    "evaluation": {
+      "alert_months_measured": 12,
+      "caught_alerts": 7,
+      "coverage_pct": 91.43,
+      "covered_months": 32,
+      "fallback_months": 0,
+      "false_alarms": 3,
+      "interval_scored_months": 35,
+      "mae_model": 202.1,
+      "mae_naive": 416.34,
+      "mean_interval_width": 918.35,
+      "missed_alerts": 5,
+      "missing_months": 0,
+      "naive_missed_alerts": 3,
+      "scored_months": 35,
+      "unpredicted_months": 0,
+      "window_months": 35
+    },
+    "forecast": {
+      "estimator": "ridge",
+      "interval_high_delays": 2146.87,
+      "interval_low_delays": 1227.79,
+      "measured_delays": null,
+      "month": "2026-12",
+      "naive_delays": 1720,
+      "predicted_delays": 1623.59,
+      "status": "pending"
+    },
+    "metrics": [
+      {
+        "detail": "Seasonal naive MAE 416.34; model is 51.5% lower across 35 scored month(s).",
+        "label": "Forecast MAE (Ridge model)",
+        "unit": "delayed trains/month",
+        "value": 202.1
+      },
+      {
+        "detail": "Baseline repeats the same month one year earlier (searching earlier observed same-month lags, else the latest prior observation). Model MAE 202.10; model is 51.5% lower across 35 scored month(s).",
+        "label": "Seasonal naive MAE",
+        "unit": "delayed trains/month",
+        "value": 416.34
+      },
+      {
+        "detail": "32 of 35 interval-scored month(s) inside the 95% band (91.43% vs 95% nominal); mean width 918.35 delayed trains/month.",
+        "label": "95% interval coverage",
+        "unit": "%",
+        "value": 91.43
+      },
+      {
+        "detail": "Threshold 1,800 delayed trains/month: model caught 7 of 12 measured alert month(s), missed 5, false alarms 3; seasonal naive missed 3 of 12.",
+        "label": "Missed alerts",
+        "unit": "months",
+        "value": 5
+      }
+    ],
+    "name": "Default scenario",
+    "note": "Units: delayed trains per month (counts, not trips or minutes). 35 of 35 window months scored; 0 without reported cells and 0 without a usable forecast are excluded from MAE and alerts. Final point 2026-12 is the next-month forecast from data through 2026-11 (not yet observed).",
+    "params": {
+      "category": "all",
+      "end": "2026-11-01",
+      "line": "A",
+      "period": "1",
+      "start": "2024-01-01",
+      "threshold": 1800
+    },
+    "row_count": 36,
+    "why": "Catalog defaults: A line, all categories, weekday, threshold 1800, full window."
+  },
+  "generated_by": "uv run python -m engine.build",
+  "reference_scenarios": [
+    {
+      "chart_points": 36,
+      "empty": false,
+      "empty_reason": null,
+      "evaluation": {
+        "alert_months_measured": 10,
+        "caught_alerts": 1,
+        "coverage_pct": 100.0,
+        "covered_months": 35,
+        "fallback_months": 0,
+        "false_alarms": 1,
+        "interval_scored_months": 35,
+        "mae_model": 2736.85,
+        "mae_naive": 3922.17,
+        "mean_interval_width": 15473.41,
+        "missed_alerts": 9,
+        "missing_months": 0,
+        "naive_missed_alerts": 8,
+        "scored_months": 35,
+        "unpredicted_months": 0,
+        "window_months": 35
+      },
+      "forecast": {
+        "estimator": "ridge",
+        "interval_high_delays": 37948.66,
+        "interval_low_delays": 24202.42,
+        "measured_delays": null,
+        "month": "2026-12",
+        "naive_delays": 31737,
+        "predicted_delays": 30305.96,
+        "status": "pending"
+      },
+      "metrics": [
+        {
+          "detail": "Seasonal naive MAE 3,922.17; model is 30.2% lower across 35 scored month(s).",
+          "label": "Forecast MAE (Ridge model)",
+          "unit": "delayed trains/month",
+          "value": 2736.85
+        },
+        {
+          "detail": "Baseline repeats the same month one year earlier (searching earlier observed same-month lags, else the latest prior observation). Model MAE 2,736.85; model is 30.2% lower across 35 scored month(s).",
+          "label": "Seasonal naive MAE",
+          "unit": "delayed trains/month",
+          "value": 3922.17
+        },
+        {
+          "detail": "35 of 35 interval-scored month(s) inside the 95% band (100.00% vs 95% nominal); mean width 15,473.41 delayed trains/month.",
+          "label": "95% interval coverage",
+          "unit": "%",
+          "value": 100.0
+        },
+        {
+          "detail": "Threshold 33,000 delayed trains/month: model caught 1 of 10 measured alert month(s), missed 9, false alarms 1; seasonal naive missed 8 of 10.",
+          "label": "Missed alerts",
+          "unit": "months",
+          "value": 9
+        }
+      ],
+      "name": "Network weekday, all categories",
+      "note": "Units: delayed trains per month (counts, not trips or minutes). 35 of 35 window months scored; 0 without reported cells and 0 without a usable forecast are excluded from MAE and alerts. Final point 2026-12 is the next-month forecast from data through 2026-11 (not yet observed).",
+      "params": {
+        "category": "all",
+        "end": "2026-11-01",
+        "line": "all",
+        "period": "1",
+        "start": "2024-01-01",
+        "threshold": 33000
+      },
+      "row_count": 36,
+      "why": "Aggregate all 23 lines; higher threshold scales with network totals."
+    },
+    {
+      "chart_points": 36,
+      "empty": false,
+      "empty_reason": null,
+      "evaluation": {
+        "alert_months_measured": 4,
+        "caught_alerts": 0,
+        "coverage_pct": 88.57,
+        "covered_months": 31,
+        "fallback_months": 0,
+        "false_alarms": 0,
+        "interval_scored_months": 35,
+        "mae_model": 159.86,
+        "mae_naive": 263.69,
+        "mean_interval_width": 657.66,
+        "missed_alerts": 4,
+        "missing_months": 0,
+        "naive_missed_alerts": 4,
+        "scored_months": 35,
+        "unpredicted_months": 0,
+        "window_months": 35
+      },
+      "forecast": {
+        "estimator": "ridge",
+        "interval_high_delays": 1234.58,
+        "interval_low_delays": 461.86,
+        "measured_delays": null,
+        "month": "2026-12",
+        "naive_delays": 549,
+        "predicted_delays": 755.24,
+        "status": "pending"
+      },
+      "metrics": [
+        {
+          "detail": "Seasonal naive MAE 263.69; model is 39.4% lower across 35 scored month(s).",
+          "label": "Forecast MAE (Ridge model)",
+          "unit": "delayed trains/month",
+          "value": 159.86
+        },
+        {
+          "detail": "Baseline repeats the same month one year earlier (searching earlier observed same-month lags, else the latest prior observation). Model MAE 159.86; model is 39.4% lower across 35 scored month(s).",
+          "label": "Seasonal naive MAE",
+          "unit": "delayed trains/month",
+          "value": 263.69
+        },
+        {
+          "detail": "31 of 35 interval-scored month(s) inside the 95% band (88.57% vs 95% nominal); mean width 657.66 delayed trains/month.",
+          "label": "95% interval coverage",
+          "unit": "%",
+          "value": 88.57
+        },
+        {
+          "detail": "Threshold 1,000 delayed trains/month: model caught 0 of 4 measured alert month(s), missed 4, false alarms 0; seasonal naive missed 4 of 4.",
+          "label": "Missed alerts",
+          "unit": "months",
+          "value": 4
+        }
+      ],
+      "name": "A line weekend, all categories",
+      "note": "Units: delayed trains per month (counts, not trips or minutes). 35 of 35 window months scored; 0 without reported cells and 0 without a usable forecast are excluded from MAE and alerts. Final point 2026-12 is the next-month forecast from data through 2026-11 (not yet observed).",
+      "params": {
+        "category": "all",
+        "end": "2026-11-01",
+        "line": "A",
+        "period": "2",
+        "start": "2024-01-01",
+        "threshold": 1000
+      },
+      "row_count": 36,
+      "why": "Switches the service period to weekend for the default line."
+    },
+    {
+      "chart_points": 36,
+      "empty": false,
+      "empty_reason": null,
+      "evaluation": {
+        "alert_months_measured": 5,
+        "caught_alerts": 0,
+        "coverage_pct": 91.43,
+        "covered_months": 32,
+        "fallback_months": 0,
+        "false_alarms": 0,
+        "interval_scored_months": 35,
+        "mae_model": 143.08,
+        "mae_naive": 178.86,
+        "mean_interval_width": 624.11,
+        "missed_alerts": 5,
+        "missing_months": 0,
+        "naive_missed_alerts": 5,
+        "scored_months": 35,
+        "unpredicted_months": 0,
+        "window_months": 35
+      },
+      "forecast": {
+        "estimator": "ridge",
+        "interval_high_delays": 1070.76,
+        "interval_low_delays": 331.9,
+        "measured_delays": null,
+        "month": "2026-12",
+        "naive_delays": 711,
+        "predicted_delays": 596.32,
+        "status": "pending"
+      },
+      "metrics": [
+        {
+          "detail": "Seasonal naive MAE 178.86; model is 20.0% lower across 35 scored month(s).",
+          "label": "Forecast MAE (Ridge model)",
+          "unit": "delayed trains/month",
+          "value": 143.08
+        },
+        {
+          "detail": "Baseline repeats the same month one year earlier (searching earlier observed same-month lags, else the latest prior observation). Model MAE 143.08; model is 20.0% lower across 35 scored month(s).",
+          "label": "Seasonal naive MAE",
+          "unit": "delayed trains/month",
+          "value": 178.86
+        },
+        {
+          "detail": "32 of 35 interval-scored month(s) inside the 95% band (91.43% vs 95% nominal); mean width 624.11 delayed trains/month.",
+          "label": "95% interval coverage",
+          "unit": "%",
+          "value": 91.43
+        },
+        {
+          "detail": "Threshold 700 delayed trains/month: model caught 0 of 5 measured alert month(s), missed 5, false alarms 0; seasonal naive missed 5 of 5.",
+          "label": "Missed alerts",
+          "unit": "months",
+          "value": 5
+        }
+      ],
+      "name": "A line weekday, Infrastructure & Equipment",
+      "note": "Units: delayed trains per month (counts, not trips or minutes). 35 of 35 window months scored; 0 without reported cells and 0 without a usable forecast are excluded from MAE and alerts. Final point 2026-12 is the next-month forecast from data through 2026-11 (not yet observed).",
+      "params": {
+        "category": "Infrastructure & Equipment",
+        "end": "2026-11-01",
+        "line": "A",
+        "period": "1",
+        "start": "2024-01-01",
+        "threshold": 700
+      },
+      "row_count": 36,
+      "why": "Focuses on one delay category with a category-scale threshold."
+    },
+    {
+      "chart_points": 36,
+      "empty": false,
+      "empty_reason": null,
+      "evaluation": {
+        "alert_months_measured": 28,
+        "caught_alerts": 22,
+        "coverage_pct": 91.43,
+        "covered_months": 32,
+        "fallback_months": 0,
+        "false_alarms": 4,
+        "interval_scored_months": 35,
+        "mae_model": 202.1,
+        "mae_naive": 416.34,
+        "mean_interval_width": 918.35,
+        "missed_alerts": 6,
+        "missing_months": 0,
+        "naive_missed_alerts": 7,
+        "scored_months": 35,
+        "unpredicted_months": 0,
+        "window_months": 35
+      },
+      "forecast": {
+        "estimator": "ridge",
+        "interval_high_delays": 2146.87,
+        "interval_low_delays": 1227.79,
+        "measured_delays": null,
+        "month": "2026-12",
+        "naive_delays": 1720,
+        "predicted_delays": 1623.59,
+        "status": "pending"
+      },
+      "metrics": [
+        {
+          "detail": "Seasonal naive MAE 416.34; model is 51.5% lower across 35 scored month(s).",
+          "label": "Forecast MAE (Ridge model)",
+          "unit": "delayed trains/month",
+          "value": 202.1
+        },
+        {
+          "detail": "Baseline repeats the same month one year earlier (searching earlier observed same-month lags, else the latest prior observation). Model MAE 202.10; model is 51.5% lower across 35 scored month(s).",
+          "label": "Seasonal naive MAE",
+          "unit": "delayed trains/month",
+          "value": 416.34
+        },
+        {
+          "detail": "32 of 35 interval-scored month(s) inside the 95% band (91.43% vs 95% nominal); mean width 918.35 delayed trains/month.",
+          "label": "95% interval coverage",
+          "unit": "%",
+          "value": 91.43
+        },
+        {
+          "detail": "Threshold 1,500 delayed trains/month: model caught 22 of 28 measured alert month(s), missed 6, false alarms 4; seasonal naive missed 7 of 28.",
+          "label": "Missed alerts",
+          "unit": "months",
+          "value": 6
+        }
+      ],
+      "name": "A line weekday, tighter alert threshold",
+      "note": "Units: delayed trains per month (counts, not trips or minutes). 35 of 35 window months scored; 0 without reported cells and 0 without a usable forecast are excluded from MAE and alerts. Final point 2026-12 is the next-month forecast from data through 2026-11 (not yet observed).",
+      "params": {
+        "category": "all",
+        "end": "2026-11-01",
+        "line": "A",
+        "period": "1",
+        "start": "2024-01-01",
+        "threshold": 1500
+      },
+      "row_count": 36,
+      "why": "Same scope and window as default with a lower alert threshold."
+    },
+    {
+      "chart_points": 13,
+      "empty": false,
+      "empty_reason": null,
+      "evaluation": {
+        "alert_months_measured": 3,
+        "caught_alerts": 0,
+        "coverage_pct": 91.67,
+        "covered_months": 11,
+        "fallback_months": 0,
+        "false_alarms": 2,
+        "interval_scored_months": 12,
+        "mae_model": 211.53,
+        "mae_naive": 383.67,
+        "mean_interval_width": 969.64,
+        "missed_alerts": 3,
+        "missing_months": 0,
+        "naive_missed_alerts": 3,
+        "scored_months": 12,
+        "unpredicted_months": 0,
+        "window_months": 12
+      },
+      "forecast": {
+        "estimator": "ridge",
+        "interval_high_delays": 2146.87,
+        "interval_low_delays": 1227.79,
+        "measured_delays": null,
+        "month": "2026-12",
+        "naive_delays": 1720,
+        "predicted_delays": 1623.59,
+        "status": "pending"
+      },
+      "metrics": [
+        {
+          "detail": "Seasonal naive MAE 383.67; model is 44.9% lower across 12 scored month(s).",
+          "label": "Forecast MAE (Ridge model)",
+          "unit": "delayed trains/month",
+          "value": 211.53
+        },
+        {
+          "detail": "Baseline repeats the same month one year earlier (searching earlier observed same-month lags, else the latest prior observation). Model MAE 211.53; model is 44.9% lower across 12 scored month(s).",
+          "label": "Seasonal naive MAE",
+          "unit": "delayed trains/month",
+          "value": 383.67
+        },
+        {
+          "detail": "11 of 12 interval-scored month(s) inside the 95% band (91.67% vs 95% nominal); mean width 969.64 delayed trains/month.",
+          "label": "95% interval coverage",
+          "unit": "%",
+          "value": 91.67
+        },
+        {
+          "detail": "Threshold 1,800 delayed trains/month: model caught 0 of 3 measured alert month(s), missed 3, false alarms 2; seasonal naive missed 3 of 3.",
+          "label": "Missed alerts",
+          "unit": "months",
+          "value": 3
+        }
+      ],
+      "name": "A line weekday, latest 12 months",
+      "note": "Units: delayed trains per month (counts, not trips or minutes). 12 of 12 window months scored; 0 without reported cells and 0 without a usable forecast are excluded from MAE and alerts. Final point 2026-12 is the next-month forecast from data through 2026-11 (not yet observed).",
+      "params": {
+        "category": "all",
+        "end": "2026-11-01",
+        "line": "A",
+        "period": "1",
+        "start": "2025-12-01",
+        "threshold": 1800
+      },
+      "row_count": 13,
+      "why": "Shortest supported window ending at the latest observed month."
+    },
+    {
+      "chart_points": 0,
+      "empty": true,
+      "empty_reason": "scope_no_observations",
+      "evaluation": {
+        "alert_months_measured": null,
+        "caught_alerts": null,
+        "coverage_pct": null,
+        "covered_months": 0,
+        "fallback_months": null,
+        "false_alarms": null,
+        "interval_scored_months": 0,
+        "mae_model": null,
+        "mae_naive": null,
+        "mean_interval_width": null,
+        "missed_alerts": null,
+        "missing_months": null,
+        "naive_missed_alerts": null,
+        "scored_months": 0,
+        "unpredicted_months": null,
+        "window_months": 35
+      },
+      "forecast": null,
+      "metrics": [
+        {
+          "detail": "Undefined: No reported B line Weekend All categories delayed-train cells exist in the 2020-01 to 2026-11 source snapshot; this scope is a supported empty result rather than zero delays. Units: delayed trains per month.",
+          "label": "Forecast MAE (Ridge model)",
+          "unit": "delayed trains/month",
+          "value": null
+        },
+        {
+          "detail": "Undefined: No reported B line Weekend All categories delayed-train cells exist in the 2020-01 to 2026-11 source snapshot; this scope is a supported empty result rather than zero delays. Units: delayed trains per month.",
+          "label": "Seasonal naive MAE",
+          "unit": "delayed trains/month",
+          "value": null
+        },
+        {
+          "detail": "Undefined: No reported B line Weekend All categories delayed-train cells exist in the 2020-01 to 2026-11 source snapshot; this scope is a supported empty result rather than zero delays. Units: delayed trains per month.",
+          "label": "95% interval coverage",
+          "unit": "%",
+          "value": null
+        },
+        {
+          "detail": "Undefined at threshold 500: No reported B line Weekend All categories delayed-train cells exist in the 2020-01 to 2026-11 source snapshot; this scope is a supported empty result rather than zero delays. Units: delayed trains per month.",
+          "label": "Missed alerts",
+          "unit": "months",
+          "value": null
+        }
+      ],
+      "name": "B line weekend, all categories (supported empty)",
+      "note": "No reported B line Weekend All categories delayed-train cells exist in the 2020-01 to 2026-11 source snapshot; this scope is a supported empty result rather than zero delays. Units: delayed trains per month.",
+      "params": {
+        "category": "all",
+        "end": "2026-11-01",
+        "line": "B",
+        "period": "2",
+        "start": "2024-01-01",
+        "threshold": 500
+      },
+      "row_count": 0,
+      "why": "B has no weekend rows in the source, so this scope returns a supported empty result."
+    },
+    {
+      "chart_points": 13,
+      "empty": false,
+      "empty_reason": null,
+      "evaluation": {
+        "alert_months_measured": null,
+        "caught_alerts": null,
+        "coverage_pct": null,
+        "covered_months": 0,
+        "fallback_months": 0,
+        "false_alarms": null,
+        "interval_scored_months": 0,
+        "mae_model": null,
+        "mae_naive": null,
+        "mean_interval_width": null,
+        "missed_alerts": null,
+        "missing_months": 12,
+        "naive_missed_alerts": null,
+        "scored_months": 0,
+        "unpredicted_months": 0,
+        "window_months": 12
+      },
+      "forecast": {
+        "estimator": "naive-fallback",
+        "interval_high_delays": null,
+        "interval_low_delays": null,
+        "measured_delays": null,
+        "month": "2025-01",
+        "naive_delays": 12,
+        "predicted_delays": 12.0,
+        "status": "pending"
+      },
+      "metrics": [
+        {
+          "detail": "Undefined: no measured month in the window has a usable forecast.",
+          "label": "Forecast MAE (Ridge model)",
+          "unit": "delayed trains/month",
+          "value": null
+        },
+        {
+          "detail": "Undefined: no measured month in the window has a usable forecast.",
+          "label": "Seasonal naive MAE",
+          "unit": "delayed trains/month",
+          "value": null
+        },
+        {
+          "detail": "Undefined: no measured month in the window has a usable forecast.",
+          "label": "95% interval coverage",
+          "unit": "%",
+          "value": null
+        },
+        {
+          "detail": "Undefined: no measured month in the window has a usable forecast at the 100 delayed-trains/month threshold.",
+          "label": "Missed alerts",
+          "unit": "months",
+          "value": null
+        }
+      ],
+      "name": "42 St Shuttle weekday External Factors, empty window",
+      "note": "No reported cells exist for this scope in 2024-01 to 2024-12, so measured values are gaps (not zero) and accuracy metrics are undefined. Final point 2025-01 is the next-month forecast from data through 2024-12 (not yet observed).",
+      "params": {
+        "category": "External Factors",
+        "end": "2024-12-01",
+        "line": "S 42nd",
+        "period": "1",
+        "start": "2024-01-01",
+        "threshold": 100
+      },
+      "row_count": 13,
+      "why": "Scope has rare reported months but none inside the 12-month window."
+    }
+  ],
+  "snapshot": "Snapshot: 19,794 reported cells, 2,965,441 delayed trains, monthly span 2020-01 to 2026-11 (83 months), from the public NY Open Data Socrata CSV export of Socrata dataset 9zbp-wz3y (source rows updated 2026-12-11 UTC)."
+}

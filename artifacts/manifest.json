@@ -1,0 +1,73 @@
+{
+  "artifact_sha256": {
+    "eda_json": "0194ed755ff412adcae2cc128cb79325657764a0687e42dfb27e7d199d2afec6",
+    "metrics_json": "e013ee6004dd16b14eedf7e8550bb0603ce24dc5a1231a2e0231db5941d32a7c",
+    "model_selection_json": "ca443cdf74a3c1c5be626ca2ab0d6c4c63947329ef97e34314de71aaafbee98a",
+    "results_md": "cea5182ca0f1c48f4c3a267608163a1ac996f9ec2d55b1626ef6334f646b4cc9"
+  },
+  "artifacts": {
+    "backtest": "artifacts/backtest.json.gz",
+    "eda": "artifacts/eda.json",
+    "metrics": "artifacts/metrics.json",
+    "model_selection": "artifacts/model_selection.json",
+    "results": "docs/results.md"
+  },
+  "build": {
+    "analysis_fits_models": false,
+    "analysis_uses_network": false,
+    "command": "uv run python -m engine.build",
+    "offline_contract": "catalog() and analyze() read only artifacts/backtest.json.gz; the raw cache data/raw/ is needed only to rebuild artifacts."
+  },
+  "data_policy": "Raw CSV is cached under ignored data/raw/; committed artifacts hold only the compact derived cell table and precomputed predictions. No credentials or private rows are used.",
+  "derived": {
+    "bytes": 267949,
+    "cells": 19794,
+    "forecast_month": "2026-12",
+    "path": "artifacts/backtest.json.gz",
+    "prediction_first_month": "2024-01",
+    "prediction_last_month": "2026-12",
+    "prediction_months": 36,
+    "scopes": 495,
+    "sha256": "0379633d39c827676902a9efa018311a0f91571bd7096ff879124579a36956b1"
+  },
+  "model": {
+    "alpha": 10.0,
+    "interval_z": 1.96,
+    "kappa": 0.5,
+    "min_train": 12,
+    "name": "ridge_log1p",
+    "selection_artifact": "artifacts/model_selection.json",
+    "validation_months": [
+      "2023-01",
+      "2023-12"
+    ]
+  },
+  "raw": {
+    "bytes": 1472965,
+    "cache_path": "data/raw/mta.csv",
+    "first_month": "2020-01",
+    "last_month": "2026-11",
+    "months": 83,
+    "rows": 19794,
+    "sha256": "a6280b900a9e7e740ac0ec3e8904175559144678f83791d47e31383ec15aa0bd",
+    "total_delays": 2965441,
+    "zero_rows": 0
+  },
+  "schema_version": 1,
+  "snapshot": "Snapshot: 19,794 reported cells, 2,965,441 delayed trains, monthly span 2020-01 to 2026-11 (83 months), from the public NY Open Data Socrata CSV export of Socrata dataset 9zbp-wz3y (source rows updated 2026-12-11 UTC).",
+  "source": {
+    "attribution": "Metropolitan Transportation Authority",
+    "dataset_id": "9zbp-wz3y",
+    "license": "NY Open Data metadata lists no license field for this public dataset (attribution: Metropolitan Transportation Authority). Consult NY Open Data terms of use before redistribution.",
+    "metadata_url": "https://data.ny.gov/api/views/9zbp-wz3y.json",
+    "name": "MTA Subway Trains Delayed: Beginning 2020",
+    "page_url": "https://data.ny.gov/Transportation/MTA-Subway-Trains-Delayed-Beginning-2020/9zbp-wz3y",
+    "publisher": "Metropolitan Transportation Authority",
+    "raw_sha256": "a6280b900a9e7e740ac0ec3e8904175559144678f83791d47e31383ec15aa0bd",
+    "rows_updated_at": "2026-12-11T19:57:57+00:00",
+    "snapshot_date": "2026-12-11",
+    "source_type": "public NY Open Data Socrata CSV export",
+    "source_url": "https://data.ny.gov/resource/9zbp-wz3y.csv?$limit=500000"
+  },
+  "title": "Transit Pulse"
+}

@@ -1,0 +1,4 @@
+# Normalize text to LF everywhere; keep hashed derived artifacts byte-exact on checkout.
+* text=auto eol=lf
+artifacts/* -text
+docs/results.md -text

@@ -1,0 +1,1086 @@
+{
+  "by_category": [
+    {
+      "category": "Crew Availability",
+      "delays": 423396,
+      "missing_cells": 422,
+      "observed_months": 83,
+      "reported_cells": 3396
+    },
+    {
+      "category": "External Factors",
+      "delays": 76923,
+      "missing_cells": 1344,
+      "observed_months": 83,
+      "reported_cells": 2474
+    },
+    {
+      "category": "Infrastructure & Equipment",
+      "delays": 866052,
+      "missing_cells": 216,
+      "observed_months": 83,
+      "reported_cells": 3602
+    },
+    {
+      "category": "Operating Conditions",
+      "delays": 387828,
+      "missing_cells": 488,
+      "observed_months": 83,
+      "reported_cells": 3330
+    },
+    {
+      "category": "Planned ROW Work",
+      "delays": 609070,
+      "missing_cells": 401,
+      "observed_months": 83,
+      "reported_cells": 3417
+    },
+    {
+      "category": "Police & Medical",
+      "delays": 602172,
+      "missing_cells": 243,
+      "observed_months": 83,
+      "reported_cells": 3575
+    }
+  ],
+  "by_day_type": [
+    {
+      "day_type": "1",
+      "delays": 2321656,
+      "label": "Weekday",
+      "reported_cells": 10579
+    },
+    {
+      "day_type": "2",
+      "delays": 643785,
+      "label": "Weekend",
+      "reported_cells": 9215
+    }
+  ],
+  "by_division": [
+    {
+      "delays": 1066318,
+      "division": "A DIVISION",
+      "reported_cells": 6613
+    },
+    {
+      "delays": 1899123,
+      "division": "B DIVISION",
+      "reported_cells": 13181
+    }
+  ],
+  "by_line": [
+    {
+      "delays": 152319,
+      "division": "A DIVISION",
+      "label": "1 line",
+      "line": "1",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 951
+    },
+    {
+      "delays": 196022,
+      "division": "A DIVISION",
+      "label": "2 line",
+      "line": "2",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 965
+    },
+    {
+      "delays": 105948,
+      "division": "A DIVISION",
+      "label": "3 line",
+      "line": "3",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 941
+    },
+    {
+      "delays": 154679,
+      "division": "A DIVISION",
+      "label": "4 line",
+      "line": "4",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 951
+    },
+    {
+      "delays": 117910,
+      "division": "A DIVISION",
+      "label": "5 line",
+      "line": "5",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 949
+    },
+    {
+      "delays": 215866,
+      "division": "A DIVISION",
+      "label": "6 line",
+      "line": "6",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 946
+    },
+    {
+      "delays": 123574,
+      "division": "A DIVISION",
+      "label": "7 line",
+      "line": "7",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 910
+    },
+    {
+      "delays": 214964,
+      "division": "B DIVISION",
+      "label": "A line",
+      "line": "A",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 988
+    },
+    {
+      "delays": 93432,
+      "division": "B DIVISION",
+      "label": "B line",
+      "line": "B",
+      "missing_months": [
+        "2020-04",
+        "2020-05"
+      ],
+      "observed_months": 81,
+      "reported_cells": 477
+    },
+    {
+      "delays": 116309,
+      "division": "B DIVISION",
+      "label": "C line",
+      "line": "C",
+      "missing_months": [
+        "2020-04"
+      ],
+      "observed_months": 82,
+      "reported_cells": 936
+    },
+    {
+      "delays": 154103,
+      "division": "B DIVISION",
+      "label": "D line",
+      "line": "D",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 961
+    },
+    {
+      "delays": 190562,
+      "division": "B DIVISION",
+      "label": "E line",
+      "line": "E",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 919
+    },
+    {
+      "delays": 216198,
+      "division": "B DIVISION",
+      "label": "F line",
+      "line": "F",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 942
+    },
+    {
+      "delays": 89797,
+      "division": "B DIVISION",
+      "label": "G line",
+      "line": "G",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 889
+    },
+    {
+      "delays": 80871,
+      "division": "B DIVISION",
+      "label": "JZ line",
+      "line": "JZ",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 960
+    },
+    {
+      "delays": 105644,
+      "division": "B DIVISION",
+      "label": "L line",
+      "line": "L",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 880
+    },
+    {
+      "delays": 84401,
+      "division": "B DIVISION",
+      "label": "M line",
+      "line": "M",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 869
+    },
+    {
+      "delays": 244965,
+      "division": "B DIVISION",
+      "label": "N line",
+      "line": "N",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 969
+    },
+    {
+      "delays": 159751,
+      "division": "B DIVISION",
+      "label": "Q line",
+      "line": "Q",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 963
+    },
+    {
+      "delays": 124851,
+      "division": "B DIVISION",
+      "label": "R line",
+      "line": "R",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 929
+    },
+    {
+      "delays": 4959,
+      "division": "B DIVISION",
+      "label": "42 St Shuttle (S 42nd)",
+      "line": "S 42nd",
+      "missing_months": [
+        "2020-04",
+        "2020-05",
+        "2020-06",
+        "2020-07",
+        "2025-04",
+        "2026-10"
+      ],
+      "observed_months": 77,
+      "reported_cells": 301
+    },
+    {
+      "delays": 3749,
+      "division": "B DIVISION",
+      "label": "Franklin Av Shuttle (S Fkln)",
+      "line": "S Fkln",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 375
+    },
+    {
+      "delays": 14567,
+      "division": "B DIVISION",
+      "label": "Rockaway Park Shuttle (S Rock)",
+      "line": "S Rock",
+      "missing_months": [],
+      "observed_months": 83,
+      "reported_cells": 823
+    }
+  ],
+  "by_month": [
+    {
+      "coverage_pct": 88.41,
+      "delays": 37186,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-01",
+      "reported_cells": 244
+    },
+    {
+      "coverage_pct": 88.04,
+      "delays": 33909,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-02",
+      "reported_cells": 243
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 21514,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-03",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 70.29,
+      "delays": 12390,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-04",
+      "reported_cells": 194
+    },
+    {
+      "coverage_pct": 78.62,
+      "delays": 9226,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-05",
+      "reported_cells": 217
+    },
+    {
+      "coverage_pct": 79.71,
+      "delays": 15511,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-06",
+      "reported_cells": 220
+    },
+    {
+      "coverage_pct": 81.88,
+      "delays": 22118,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-07",
+      "reported_cells": 226
+    },
+    {
+      "coverage_pct": 89.49,
+      "delays": 23765,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-08",
+      "reported_cells": 247
+    },
+    {
+      "coverage_pct": 82.61,
+      "delays": 23093,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-09",
+      "reported_cells": 228
+    },
+    {
+      "coverage_pct": 83.7,
+      "delays": 22258,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-10",
+      "reported_cells": 231
+    },
+    {
+      "coverage_pct": 86.96,
+      "delays": 22024,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-11",
+      "reported_cells": 240
+    },
+    {
+      "coverage_pct": 87.32,
+      "delays": 26188,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2020-12",
+      "reported_cells": 241
+    },
+    {
+      "coverage_pct": 84.06,
+      "delays": 22579,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-01",
+      "reported_cells": 232
+    },
+    {
+      "coverage_pct": 88.77,
+      "delays": 25293,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-02",
+      "reported_cells": 245
+    },
+    {
+      "coverage_pct": 78.62,
+      "delays": 23664,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-03",
+      "reported_cells": 217
+    },
+    {
+      "coverage_pct": 82.25,
+      "delays": 20882,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-04",
+      "reported_cells": 227
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 28529,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-05",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 85.14,
+      "delays": 37151,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-06",
+      "reported_cells": 235
+    },
+    {
+      "coverage_pct": 88.77,
+      "delays": 36015,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-07",
+      "reported_cells": 245
+    },
+    {
+      "coverage_pct": 88.41,
+      "delays": 38115,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-08",
+      "reported_cells": 244
+    },
+    {
+      "coverage_pct": 87.32,
+      "delays": 39990,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-09",
+      "reported_cells": 241
+    },
+    {
+      "coverage_pct": 88.41,
+      "delays": 38346,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-10",
+      "reported_cells": 244
+    },
+    {
+      "coverage_pct": 86.96,
+      "delays": 37183,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-11",
+      "reported_cells": 240
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 43420,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2021-12",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 92.75,
+      "delays": 39557,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-01",
+      "reported_cells": 256
+    },
+    {
+      "coverage_pct": 90.58,
+      "delays": 39074,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-02",
+      "reported_cells": 250
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 42431,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-03",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 85.14,
+      "delays": 40139,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-04",
+      "reported_cells": 235
+    },
+    {
+      "coverage_pct": 86.59,
+      "delays": 42053,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-05",
+      "reported_cells": 239
+    },
+    {
+      "coverage_pct": 85.51,
+      "delays": 42291,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-06",
+      "reported_cells": 236
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 46544,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-07",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 41994,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-08",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 88.04,
+      "delays": 40809,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-09",
+      "reported_cells": 243
+    },
+    {
+      "coverage_pct": 91.3,
+      "delays": 44466,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-10",
+      "reported_cells": 252
+    },
+    {
+      "coverage_pct": 89.49,
+      "delays": 39139,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-11",
+      "reported_cells": 247
+    },
+    {
+      "coverage_pct": 90.94,
+      "delays": 40675,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2022-12",
+      "reported_cells": 251
+    },
+    {
+      "coverage_pct": 87.32,
+      "delays": 32479,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-01",
+      "reported_cells": 241
+    },
+    {
+      "coverage_pct": 84.78,
+      "delays": 31486,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-02",
+      "reported_cells": 234
+    },
+    {
+      "coverage_pct": 87.68,
+      "delays": 37771,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-03",
+      "reported_cells": 242
+    },
+    {
+      "coverage_pct": 85.51,
+      "delays": 32911,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-04",
+      "reported_cells": 236
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 39311,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-05",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 85.14,
+      "delays": 35823,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-06",
+      "reported_cells": 235
+    },
+    {
+      "coverage_pct": 86.59,
+      "delays": 38246,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-07",
+      "reported_cells": 239
+    },
+    {
+      "coverage_pct": 85.51,
+      "delays": 36800,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-08",
+      "reported_cells": 236
+    },
+    {
+      "coverage_pct": 88.41,
+      "delays": 37274,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-09",
+      "reported_cells": 244
+    },
+    {
+      "coverage_pct": 85.51,
+      "delays": 41082,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-10",
+      "reported_cells": 236
+    },
+    {
+      "coverage_pct": 86.96,
+      "delays": 38468,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-11",
+      "reported_cells": 240
+    },
+    {
+      "coverage_pct": 90.58,
+      "delays": 43519,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2023-12",
+      "reported_cells": 250
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 45963,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-01",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 90.22,
+      "delays": 43384,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-02",
+      "reported_cells": 249
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 42181,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-03",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 86.59,
+      "delays": 41297,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-04",
+      "reported_cells": 239
+    },
+    {
+      "coverage_pct": 86.96,
+      "delays": 38884,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-05",
+      "reported_cells": 240
+    },
+    {
+      "coverage_pct": 84.78,
+      "delays": 37237,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-06",
+      "reported_cells": 234
+    },
+    {
+      "coverage_pct": 86.23,
+      "delays": 41151,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-07",
+      "reported_cells": 238
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 41123,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-08",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 82.97,
+      "delays": 38870,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-09",
+      "reported_cells": 229
+    },
+    {
+      "coverage_pct": 84.78,
+      "delays": 39492,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-10",
+      "reported_cells": 234
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 36976,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-11",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 88.77,
+      "delays": 42862,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2024-12",
+      "reported_cells": 245
+    },
+    {
+      "coverage_pct": 87.32,
+      "delays": 39373,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-01",
+      "reported_cells": 241
+    },
+    {
+      "coverage_pct": 85.51,
+      "delays": 35368,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-02",
+      "reported_cells": 236
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 34920,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-03",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 81.88,
+      "delays": 34815,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-04",
+      "reported_cells": 226
+    },
+    {
+      "coverage_pct": 85.14,
+      "delays": 33883,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-05",
+      "reported_cells": 235
+    },
+    {
+      "coverage_pct": 87.68,
+      "delays": 36503,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-06",
+      "reported_cells": 242
+    },
+    {
+      "coverage_pct": 84.06,
+      "delays": 39122,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-07",
+      "reported_cells": 232
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 33594,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-08",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 86.23,
+      "delays": 33293,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-09",
+      "reported_cells": 238
+    },
+    {
+      "coverage_pct": 85.14,
+      "delays": 37777,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-10",
+      "reported_cells": 235
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 32667,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-11",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 92.03,
+      "delays": 39203,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2025-12",
+      "reported_cells": 254
+    },
+    {
+      "coverage_pct": 89.86,
+      "delays": 35348,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-01",
+      "reported_cells": 248
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 37961,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-02",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 83.33,
+      "delays": 39008,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-03",
+      "reported_cells": 230
+    },
+    {
+      "coverage_pct": 84.06,
+      "delays": 37155,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-04",
+      "reported_cells": 232
+    },
+    {
+      "coverage_pct": 85.87,
+      "delays": 41149,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-05",
+      "reported_cells": 237
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 40533,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-06",
+      "reported_cells": 246
+    },
+    {
+      "coverage_pct": 87.68,
+      "delays": 42456,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-07",
+      "reported_cells": 242
+    },
+    {
+      "coverage_pct": 86.59,
+      "delays": 42663,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-08",
+      "reported_cells": 239
+    },
+    {
+      "coverage_pct": 86.96,
+      "delays": 39858,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-09",
+      "reported_cells": 240
+    },
+    {
+      "coverage_pct": 81.88,
+      "delays": 46400,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-10",
+      "reported_cells": 226
+    },
+    {
+      "coverage_pct": 89.13,
+      "delays": 38281,
+      "expected_cells": 276,
+      "explicit_zero_rows": 0,
+      "month": "2026-11",
+      "reported_cells": 246
+    }
+  ],
+  "by_year": [
+    {
+      "delays": 269182,
+      "months_present": 12,
+      "reported_cells": 2768,
+      "year": "2020"
+    },
+    {
+      "delays": 391167,
+      "months_present": 12,
+      "reported_cells": 2862,
+      "year": "2021"
+    },
+    {
+      "delays": 499172,
+      "months_present": 12,
+      "reported_cells": 2938,
+      "year": "2022"
+    },
+    {
+      "delays": 445170,
+      "months_present": 12,
+      "reported_cells": 2870,
+      "year": "2023"
+    },
+    {
+      "delays": 489420,
+      "months_present": 12,
+      "reported_cells": 2874,
+      "year": "2024"
+    },
+    {
+      "delays": 430518,
+      "months_present": 12,
+      "reported_cells": 2850,
+      "year": "2025"
+    },
+    {
+      "delays": 440812,
+      "months_present": 11,
+      "reported_cells": 2632,
+      "year": "2026"
+    }
+  ],
+  "missing_vs_zero": {
+    "line_month_gap_count": 9,
+    "line_month_gaps": [
+      {
+        "line": "B",
+        "month": "2020-04"
+      },
+      {
+        "line": "B",
+        "month": "2020-05"
+      },
+      {
+        "line": "C",
+        "month": "2020-04"
+      },
+      {
+        "line": "S 42nd",
+        "month": "2020-04"
+      },
+      {
+        "line": "S 42nd",
+        "month": "2020-05"
+      },
+      {
+        "line": "S 42nd",
+        "month": "2020-06"
+      },
+      {
+        "line": "S 42nd",
+        "month": "2020-07"
+      },
+      {
+        "line": "S 42nd",
+        "month": "2025-04"
+      },
+      {
+        "line": "S 42nd",
+        "month": "2026-10"
+      }
+    ],
+    "rule": "An absent line x day-type x category x month cell is unreported, not zero. Monthly scope totals are null when no cell is reported and equal the sum of reported cells otherwise; explicit zero rows (none in this snapshot) would be observed zeros."
+  },
+  "snapshot": "Snapshot: 19,794 reported cells, 2,965,441 delayed trains, monthly span 2020-01 to 2026-11 (83 months), from the public NY Open Data Socrata CSV export of Socrata dataset 9zbp-wz3y (source rows updated 2026-12-11 UTC).",
+  "source": {
+    "attribution": "Metropolitan Transportation Authority",
+    "dataset_id": "9zbp-wz3y",
+    "license": "NY Open Data metadata lists no license field for this public dataset (attribution: Metropolitan Transportation Authority). Consult NY Open Data terms of use before redistribution.",
+    "page_url": "https://data.ny.gov/Transportation/MTA-Subway-Trains-Delayed-Beginning-2020/9zbp-wz3y",
+    "raw_sha256": "a6280b900a9e7e740ac0ec3e8904175559144678f83791d47e31383ec15aa0bd",
+    "rows_updated_at": "2026-12-11T19:57:57+00:00",
+    "source_type": "public NY Open Data Socrata CSV export",
+    "source_url": "https://data.ny.gov/resource/9zbp-wz3y.csv?$limit=500000"
+  },
+  "totals": {
+    "categories": 6,
+    "coverage_pct": 86.41,
+    "day_types": 2,
+    "delays": 2965441,
+    "expected_full_grid_cells": 22908,
+    "explicit_zero_rows": 0,
+    "first_month": "2020-01",
+    "last_month": "2026-11",
+    "lines": 23,
+    "missing_cells": 3114,
+    "months": 83,
+    "reported_cells": 19794
+  },
+  "validation": {
+    "checks": {
+      "all_expected_categories_present": true,
+      "all_expected_lines_present": true,
+      "both_day_types_present": true,
+      "delays_non_negative_integers": true,
+      "duplicate_cell_keys": 0,
+      "explicit_zero_delay_rows": 0,
+      "header_exact": true,
+      "line_division_consistent": true,
+      "months_contiguous_from_2020_01": true,
+      "months_without_any_cell": 0,
+      "total_delays_matches_cell_sum": true
+    },
+    "status": "passed"
+  }
+}
