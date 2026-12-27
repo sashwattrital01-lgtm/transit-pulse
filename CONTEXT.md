@@ -191,3 +191,7 @@ then.
   but missed more alert months than naive (5 vs 3).
 - Source metadata license field is unset; attribution is MTA. Snapshot is fixed at source
   update 2026-12-11 until rebuilt from a fresh public download.
+
+## Service integration
+
+Verified ed5071f with the FastAPI service on 27 December 2026. The  Python tests passed, including evidence checks against the installed engine. The service normalizes query inputs and tags each response with an identifier derived from the inputs and the result. CSV and PDF export routes share the same identifier. Run uv run --locked python -m pytest -q to verify the integration.
